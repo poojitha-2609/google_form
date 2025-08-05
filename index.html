@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google form</title>
+</head>
+<style>
+
+  .font{
+    font-style: italic;
+    padding: 10px;
+    border-radius: 8px;
+  }
+  input{
+    border-radius: 10px;
+    padding: 6px;
+    margin: 10px;
+  }
+  fieldset{
+    width: 400px;
+ background-color:#FFFFFF;
+    margin: auto;
+    color:blueviolet;
+    font-size: 20px;
+  } 
+  h3{
+    color: brown;
+  } 
+  form{
+    background:#E3F2FD;
+  }
+  .submit:hover{
+    background-color: aqua;
+  }
+  .submit{
+    padding-left:20px ; 
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-size: 15px;
+  }
+
+</style>
+
+
+<body>
+    <form>
+
+        <fieldset><legend><h2><i>Google Form</i></h2></legend>
+
+            <label><i>User Name:</i></label><br>
+                <input type="text"><br>
+                <label><i>Email</i></label><br>
+                <input type="email"><br>
+                <label><i>Phone No:</i></label><br>
+                <input type="text"><br>
+                <label><i>Date Of Birth:</i></label><br>
+                <input type="datetime-local">
+                <h3><i>Gender</i></h3>
+                <input type="radio">
+                <label><i>Male</i></label><br>
+                <input type="radio">
+                <label><i>Female</i></label><br>
+                <h3><i>Course</i></h3>
+                <input type="checkbox">
+                 <label><i>Python</i></label><br>
+                 <input type="checkbox">
+                 <label><i>Java</i></label><br>
+     
+                 <input type="checkbox">
+                 <label><i>Mern Stack</i></label><br><br>
+     
+                <label><h3><i>Designation:</i></h3></label><br>
+                <select class="font">                   
+                     <option value="">select a Designation</option>
+                    <option value="">Software engineering</option>
+                    <option value="">sr.software engineering</option>
+                    <option value="">tech lead</option>
+
+                </select><br><br>
+                <h3>Current Location:</h3>
+                                <textarea name="Current location" id="Current address" cols="30" rows="10"></textarea><br><br>
+
+                 <input type="submit" class="submit">
+            </fieldset>
+        </form>            
+         
+         
+</body>
+</html>
